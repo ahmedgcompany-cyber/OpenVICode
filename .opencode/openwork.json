@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "approval": "manual",
+  "skills": [],
+  "plugins": [],
+  "mcpConnectors": [],
+  "commands": [],
+  "triggerReload": "yes",
+  "providers": [
+    {
+      "name": "local-llama",
+      "provider": "ollama",
+      "baseUrl": "http://localhost:11434",
+      "model": "llama3",
+      "enabled": true
+    },
+    {
+      "name": "claude",
+      "provider": "anthropic",
+      "apiKey": "sk-ant-test",
+      "baseUrl": "https://api.anthropic.com",
+      "model": "claude-sonnet-4",
+      "enabled": true
+    }
+  ]
+}

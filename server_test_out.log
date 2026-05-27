@@ -1,0 +1,7 @@
+﻿{"level":"INFO","module":"store","message":"Session store initialized","ts":"2026-05-08T14:45:59.689Z"}
+{"level":"INFO","module":"audit","message":"Audit store initialized","ts":"2026-05-08T14:45:59.690Z"}
+{"level":"INFO","module":"engine","message":"OpenCode engine initialized at http://127.0.0.1:58075","ts":"2026-05-08T14:46:01.442Z"}
+{"level":"INFO","module":"routes:workspace","message":"Loaded existing workspace: 7ec304ae at C:\\Users\\AHMED\\OneDrive\\Desktop\\OpenVICode","ts":"2026-05-08T14:46:01.443Z"}
+{"level":"INFO","module":"watcher","message":"Config watcher started","ts":"2026-05-08T14:46:01.444Z"}
+{"level":"INFO","module":"server","message":"Server started on http://localhost:4100","ts":"2026-05-08T14:46:01.447Z"}
+{"level":"INFO","module":"server","message":"Owner token (save this): 822658a68e0a6752f91a06c8010a8a6fa85a9e88e1509bf612058edb1a81c587","ts":"2026-05-08T14:46:01.447Z"}

@@ -1,0 +1,8 @@
+
+> @openwork/cli@0.1.0 build C:\Users\AHMED\OneDrive\Desktop\OpenVICode\packages\cli
+> bun build --target=bun ./src/index.ts --outdir ./dist
+
+Bundled 2 modules in 31ms
+
+  index.js  141.84 KB  (entry point)
+

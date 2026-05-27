@@ -1,0 +1,6 @@
+$ bun --watch src/index.ts
+warn: File C:\Users\AHMED\OneDrive\Desktop\OpenVICode\packages\shared\dist\index.js is not in the project directory and will not be watched
+warn: File C:\Users\AHMED\OneDrive\Desktop\OpenVICode\packages\shared\dist\constants.js is not in the project directory and will not be watched
+warn: File C:\Users\AHMED\OneDrive\Desktop\OpenVICode\packages\shared\dist\schemas.js is not in the project directory and will not be watched
+warn: File C:\Users\AHMED\OneDrive\Desktop\OpenVICode\packages\shared\dist\errors.js is not in the project directory and will not be watched
+warn: File C:\Users\AHMED\OneDrive\Desktop\OpenVICode\packages\shared\dist\types.js is not in the project directory and will not be watched

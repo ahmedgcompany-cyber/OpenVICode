@@ -1,0 +1,8 @@
+
+> @openwork/desktop@0.1.0 build C:\Users\AHMED\OneDrive\Desktop\OpenVICode\packages\desktop
+> bun build --target=node --outdir ./dist --external electron ./src/main.ts
+
+Bundled 1 module in 29ms
+
+  main.js  2.50 KB  (entry point)
+

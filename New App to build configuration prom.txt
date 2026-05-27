@@ -1,0 +1,33 @@
+New App to build configuration prompt :
+
+Build me a local-first AI agent control panel called OpenVICode. It's a desktop and web app that lets people run agentic AI workflows through a clean chat interface, with full transparency into what the agent is doing and why.
+
+The core idea: a "Bob" persona configures workspaces, skills, plugins, and MCP connectors. A "Susan" persona just chats with the system and gets work done. Both use the same UI. Bob sees more controls; Susan sees a clean chat surface.
+
+The app has three runtime modes. Desktop host mode is the primary one — an Electron shell starts a local server on loopback (port 4096 or nearby), which manages an OpenCode process and serves the React UI. CLI orchestrator mode runs headless via `openwork start --workspace /path --approval auto|manual` and exposes the same HTTP API surface. Cloud worker mode lets the app connect to a remote hosted worker by pasting a URL and token.
+
+For the backend server, build a TypeScript/Node.js HTTP server (using Bun as the runtime) that handles workspace management, session routing, file watching with hot reload, an approval queue, and an audit trail. Key routes include `/health`, `/workspace/:id/status`, `/workspace/:id/sessions`, `/workspace/:id/skills`, `/workspace/:id/plugins`, `/workspace/:id/mcp`, `/workspace/:id/commands`, `/workspace/:id/events` (SSE stream), and `/workspace/:id/audit`. The server reads and writes workspace config to `.opencode/openwork.json` and manages skills as markdown files in `.opencode/skills/`. Session state goes in SQLite. Audit trail is append-only JSONL. All filesystem mutations go through the server API — never directly from the frontend.
+
+The permission system is important. When the agent wants to do something (access a file, call a tool), it emits a permission request. The server queues it. The UI shows the user what's being asked and why, with three choices: allow once, allow for this session, or always allow. There's a 30-second timeout that auto-rejects if the user doesn't respond. Every approval and denial is recorded in the audit log with actor, timestamp, and scope. The server can also run in `auto` approval mode for headless use.
+
+Hot reload works like this: a file watcher detects config changes, marks a reload as required, defers it if sessions are active, and shows a banner with a reason and a button. On reload, the server calls OpenCode dispose, then re-reads config on the next prompt. Capture active session IDs before reload so they can resume.
+
+For the OpenCode integration, treat it as an external engine. Stub it out with a mock that accepts prompts, emits fake SSE events (thoughts, tool calls, steps, results), and responds to permission requests. The real integration uses `@opencode-ai/sdk` and spawns OpenCode as a child process or connects over HTTP. Only the server talks to OpenCode — the frontend never dials it directly.
+
+For the frontend, use React 19 with React Router 7, Zustand for global state, and TanStack Query for async server data. Structure it around domains: session, workspace, settings. The main layout has a left sidebar (workspace list, session list, new button) and a main content area. Routes are `/workspace/:id/session`, `/workspace/:id/session/:sessionId`, and `/workspace/:id/settings/:tab`.
+
+The session chat screen shows a streaming transcript with real-time tool calls, reasoning steps, and file diffs. At the bottom is a composer with multi-part input (text, file attachments). There's a status bar showing model, cost, and token count. A collapsible side panel shows the execution timeline.
+
+Settings has tabs for General, Extensions (skills, plugins, MCP, commands), Debug (runtime logs, audit trail), and Preferences (appearance, language).
+
+Use TailwindCSS 4 and Radix UI color scales. The visual style is premium and operational — structure over effects. Page background is `#f6f9fc`. White panels sit on top. Borders are 1px subtle gray. Shadows are minimal. Radius is 6px. Typography is IBM Plex Sans for body and Geist Mono for code. Base font size is 13px body, 11px small, 15–24px for headings. Use an 8px spacing grid. Support dark mode via a `dark` class toggle. Animate at 60fps with smooth micro-interactions.
+
+For auth, generate a random token on each desktop launch and store it in app-data for reuse. Support three token scopes: owner (full access), collaborator (limited writes), viewer (read-only). Viewers can't reply to permission requests or POST mutations.
+
+For the cloud worker and Den platform, stub everything with mocks — fake sign-in, fake worker provisioning, fake connect credentials. The real path would use better-auth with OAuth, MySQL with Prisma, and Daytona for sandbox containers, but those are optional additions.
+
+For the messaging bridge (Slack, Telegram, WhatsApp), include a stub OpenCodeRouter process that accepts a message, routes it to a workspace, and echoes a fake response. Real integration uses Slack Socket Mode and the Grammy Telegram SDK.
+
+Use pnpm workspaces as the monorepo manager, Vite for the frontend build, Bun for server and CLI builds, and Turbo for task orchestration. The Electron shell should spawn the server process, manage its lifecycle, and handle auto-update.
+
+Once everything is wired up, actually run the app. Start the server, open the desktop shell or hit the web UI, create a workspace, start a session, send a prompt, confirm the fake agent streams back events, trigger a permission request and approve it, check the audit log has an entry, and confirm hot reload works when you touch a config file. Don't just verify it compiles — exercise the full flow and confirm it behaves as described.

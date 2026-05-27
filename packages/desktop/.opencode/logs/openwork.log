@@ -1,0 +1,45 @@
+{"level":"INFO","module":"auth","message":"Owner token generated","ts":"2026-05-08T17:05:51.108Z"}
+{"level":"INFO","module":"store","message":"Session store initialized","ts":"2026-05-08T17:05:51.113Z"}
+{"level":"INFO","module":"audit","message":"Audit store initialized","ts":"2026-05-08T17:05:51.114Z"}
+{"level":"INFO","module":"engine","message":"OpenCode engine initialized at http://127.0.0.1:59312","ts":"2026-05-08T17:05:54.052Z"}
+{"level":"INFO","module":"watcher","message":"Config watcher started","ts":"2026-05-08T17:05:54.054Z"}
+{"level":"INFO","module":"server","message":"Server started on http://localhost:4103","ts":"2026-05-08T17:05:54.057Z"}
+{"level":"INFO","module":"server","message":"Owner token (save this): 0ed8663ff9d1ee94185c6f4fdcaeb92ba9248f2685ae5a008215677e977f80e9","ts":"2026-05-08T17:05:54.057Z"}
+{"level":"INFO","module":"store","message":"Session store initialized","ts":"2026-05-08T18:33:08.808Z"}
+{"level":"INFO","module":"audit","message":"Audit store initialized","ts":"2026-05-08T18:33:08.811Z"}
+{"level":"INFO","module":"engine","message":"OpenCode engine initialized at http://127.0.0.1:60323","ts":"2026-05-08T18:33:11.384Z"}
+{"level":"INFO","module":"watcher","message":"Config watcher started","ts":"2026-05-08T18:33:11.385Z"}
+{"level":"INFO","module":"server","message":"Server started on http://localhost:4110","ts":"2026-05-08T18:33:11.389Z"}
+{"level":"INFO","module":"server","message":"Owner token (save this): 0ed8663ff9d1ee94185c6f4fdcaeb92ba9248f2685ae5a008215677e977f80e9","ts":"2026-05-08T18:33:11.389Z"}
+{"level":"INFO","module":"store","message":"Session store initialized","ts":"2026-05-08T18:37:45.446Z"}
+{"level":"INFO","module":"audit","message":"Audit store initialized","ts":"2026-05-08T18:37:45.448Z"}
+{"level":"INFO","module":"engine","message":"OpenCode engine initialized at http://127.0.0.1:64474","ts":"2026-05-08T18:37:48.316Z"}
+{"level":"INFO","module":"watcher","message":"Config watcher started","ts":"2026-05-08T18:37:48.318Z"}
+{"level":"INFO","module":"store","message":"Session store initialized","ts":"2026-05-08T18:39:06.347Z"}
+{"level":"INFO","module":"audit","message":"Audit store initialized","ts":"2026-05-08T18:39:06.350Z"}
+{"level":"INFO","module":"engine","message":"OpenCode engine initialized at http://127.0.0.1:62527","ts":"2026-05-08T18:39:09.319Z"}
+{"level":"INFO","module":"watcher","message":"Config watcher started","ts":"2026-05-08T18:39:09.321Z"}
+{"level":"INFO","module":"store","message":"Session store initialized","ts":"2026-05-08T18:46:27.320Z"}
+{"level":"INFO","module":"audit","message":"Audit store initialized","ts":"2026-05-08T18:46:27.321Z"}
+{"level":"INFO","module":"engine","message":"OpenCode engine initialized at http://127.0.0.1:61441","ts":"2026-05-08T18:46:30.096Z"}
+{"level":"INFO","module":"watcher","message":"Config watcher started","ts":"2026-05-08T18:46:30.098Z"}
+{"level":"INFO","module":"store","message":"Session store initialized","ts":"2026-05-08T19:03:36.856Z"}
+{"level":"INFO","module":"audit","message":"Audit store initialized","ts":"2026-05-08T19:03:36.862Z"}
+{"level":"INFO","module":"engine","message":"OpenCode engine initialized at http://127.0.0.1:52777","ts":"2026-05-08T19:03:40.440Z"}
+{"level":"INFO","module":"watcher","message":"Config watcher started","ts":"2026-05-08T19:03:40.443Z"}
+{"level":"INFO","module":"store","message":"Session store initialized","ts":"2026-05-10T07:07:11.206Z"}
+{"level":"INFO","module":"audit","message":"Audit store initialized","ts":"2026-05-10T07:07:11.208Z"}
+{"level":"INFO","module":"engine","message":"OpenCode engine initialized at http://127.0.0.1:56153","ts":"2026-05-10T07:07:14.087Z"}
+{"level":"INFO","module":"watcher","message":"Config watcher started","ts":"2026-05-10T07:07:14.090Z"}
+{"level":"INFO","module":"store","message":"Session store initialized","ts":"2026-05-10T07:13:28.752Z"}
+{"level":"INFO","module":"audit","message":"Audit store initialized","ts":"2026-05-10T07:13:28.753Z"}
+{"level":"INFO","module":"engine","message":"OpenCode engine initialized at http://127.0.0.1:62010","ts":"2026-05-10T07:13:31.508Z"}
+{"level":"INFO","module":"watcher","message":"Config watcher started","ts":"2026-05-10T07:13:31.511Z"}
+{"level":"INFO","module":"store","message":"Session store initialized","ts":"2026-05-10T08:15:46.000Z"}
+{"level":"INFO","module":"audit","message":"Audit store initialized","ts":"2026-05-10T08:15:46.004Z"}
+{"level":"INFO","module":"engine","message":"OpenCode engine initialized at http://127.0.0.1:49688","ts":"2026-05-10T08:15:48.888Z"}
+{"level":"INFO","module":"watcher","message":"Config watcher started","ts":"2026-05-10T08:15:48.890Z"}
+{"level":"INFO","module":"store","message":"Session store initialized","ts":"2026-05-10T09:52:39.754Z"}
+{"level":"INFO","module":"audit","message":"Audit store initialized","ts":"2026-05-10T09:52:39.758Z"}
+{"level":"INFO","module":"engine","message":"OpenCode engine initialized at http://127.0.0.1:4096 with providers from config","ts":"2026-05-10T09:52:43.137Z"}
+{"level":"INFO","module":"watcher","message":"Config watcher started","ts":"2026-05-10T09:52:43.139Z"}

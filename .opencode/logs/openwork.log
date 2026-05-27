@@ -1,0 +1,89 @@
+{"level":"INFO","module":"store","message":"Session store initialized","ts":"2026-05-10T06:29:09.604Z"}
+{"level":"INFO","module":"audit","message":"Audit store initialized","ts":"2026-05-10T06:29:09.607Z"}
+{"level":"INFO","module":"engine","message":"OpenCode engine initialized at http://127.0.0.1:4096","ts":"2026-05-10T06:29:14.558Z"}
+{"level":"INFO","module":"routes:workspace","message":"Loaded existing workspace: 7ec304ae at C:\\Users\\AHMED\\OneDrive\\Desktop\\OpenVICode","ts":"2026-05-10T06:29:14.560Z"}
+{"level":"INFO","module":"watcher","message":"Config watcher started","ts":"2026-05-10T06:29:14.561Z"}
+{"level":"INFO","module":"store","message":"Session store initialized","ts":"2026-05-10T06:29:45.243Z"}
+{"level":"INFO","module":"audit","message":"Audit store initialized","ts":"2026-05-10T06:29:45.245Z"}
+{"level":"INFO","module":"engine","message":"OpenCode engine initialized at http://127.0.0.1:58660","ts":"2026-05-10T06:29:48.117Z"}
+{"level":"INFO","module":"routes:workspace","message":"Loaded existing workspace: 7ec304ae at C:\\Users\\AHMED\\OneDrive\\Desktop\\OpenVICode","ts":"2026-05-10T06:29:48.118Z"}
+{"level":"INFO","module":"watcher","message":"Config watcher started","ts":"2026-05-10T06:29:48.120Z"}
+{"level":"INFO","module":"server","message":"Server started on http://localhost:4100","ts":"2026-05-10T06:29:48.123Z"}
+{"level":"INFO","module":"server","message":"Owner token (save this): 822658a68e0a6752f91a06c8010a8a6fa85a9e88e1509bf612058edb1a81c587","ts":"2026-05-10T06:29:48.123Z"}
+{"level":"INFO","module":"store","message":"Session store initialized","ts":"2026-05-10T06:30:34.571Z"}
+{"level":"INFO","module":"audit","message":"Audit store initialized","ts":"2026-05-10T06:30:34.574Z"}
+{"level":"INFO","module":"engine","message":"OpenCode engine initialized at http://127.0.0.1:50190","ts":"2026-05-10T06:30:37.527Z"}
+{"level":"INFO","module":"routes:workspace","message":"Loaded existing workspace: 7ec304ae at C:\\Users\\AHMED\\OneDrive\\Desktop\\OpenVICode","ts":"2026-05-10T06:30:37.528Z"}
+{"level":"INFO","module":"watcher","message":"Config watcher started","ts":"2026-05-10T06:30:37.529Z"}
+{"level":"INFO","module":"server","message":"Server started on http://localhost:4100","ts":"2026-05-10T06:30:37.533Z"}
+{"level":"INFO","module":"server","message":"Owner token (save this): 822658a68e0a6752f91a06c8010a8a6fa85a9e88e1509bf612058edb1a81c587","ts":"2026-05-10T06:30:37.533Z"}
+{"level":"ERROR","module":"router","message":"Route handler error for GET /health","data":"cors is not defined","ts":"2026-05-10T06:30:38.694Z"}
+{"level":"ERROR","module":"router","message":"Route handler error for GET /workspace","data":"cors is not defined","ts":"2026-05-10T06:30:38.717Z"}
+{"level":"ERROR","module":"router","message":"Route handler error for GET /workspace/7ec304ae/status","data":"cors is not defined","ts":"2026-05-10T06:30:38.740Z"}
+{"level":"ERROR","module":"router","message":"Route handler error for GET /workspace/7ec304ae/sessions","data":"cors is not defined","ts":"2026-05-10T06:30:38.745Z"}
+{"level":"ERROR","module":"router","message":"Route handler error for GET /workspace/7ec304ae/skills","data":"cors is not defined","ts":"2026-05-10T06:30:38.770Z"}
+{"level":"ERROR","module":"router","message":"Route handler error for GET /workspace/7ec304ae/mcp","data":"cors is not defined","ts":"2026-05-10T06:30:38.775Z"}
+{"level":"ERROR","module":"router","message":"Route handler error for GET /workspace/7ec304ae/plugins","data":"cors is not defined","ts":"2026-05-10T06:30:38.780Z"}
+{"level":"ERROR","module":"router","message":"Route handler error for GET /workspace/7ec304ae/audit","data":"cors is not defined","ts":"2026-05-10T06:30:38.792Z"}
+{"level":"INFO","module":"store","message":"Session store initialized","ts":"2026-05-10T06:34:39.346Z"}
+{"level":"INFO","module":"audit","message":"Audit store initialized","ts":"2026-05-10T06:34:39.348Z"}
+{"level":"INFO","module":"engine","message":"OpenCode engine initialized at http://127.0.0.1:61963","ts":"2026-05-10T06:34:41.956Z"}
+{"level":"INFO","module":"routes:workspace","message":"Loaded existing workspace: 7ec304ae at C:\\Users\\AHMED\\OneDrive\\Desktop\\OpenVICode","ts":"2026-05-10T06:34:41.957Z"}
+{"level":"INFO","module":"watcher","message":"Config watcher started","ts":"2026-05-10T06:34:41.959Z"}
+{"level":"INFO","module":"store","message":"Session store initialized","ts":"2026-05-10T06:35:19.481Z"}
+{"level":"INFO","module":"audit","message":"Audit store initialized","ts":"2026-05-10T06:35:19.483Z"}
+{"level":"INFO","module":"engine","message":"OpenCode engine initialized at http://127.0.0.1:4096","ts":"2026-05-10T06:35:22.137Z"}
+{"level":"INFO","module":"routes:workspace","message":"Loaded existing workspace: 7ec304ae at C:\\Users\\AHMED\\OneDrive\\Desktop\\OpenVICode","ts":"2026-05-10T06:35:22.138Z"}
+{"level":"INFO","module":"watcher","message":"Config watcher started","ts":"2026-05-10T06:35:22.139Z"}
+{"level":"INFO","module":"store","message":"Session store initialized","ts":"2026-05-10T06:35:42.987Z"}
+{"level":"INFO","module":"audit","message":"Audit store initialized","ts":"2026-05-10T06:35:42.988Z"}
+{"level":"INFO","module":"engine","message":"OpenCode engine initialized at http://127.0.0.1:49694","ts":"2026-05-10T06:35:45.807Z"}
+{"level":"INFO","module":"routes:workspace","message":"Loaded existing workspace: 7ec304ae at C:\\Users\\AHMED\\OneDrive\\Desktop\\OpenVICode","ts":"2026-05-10T06:35:45.808Z"}
+{"level":"INFO","module":"watcher","message":"Config watcher started","ts":"2026-05-10T06:35:45.809Z"}
+{"level":"INFO","module":"store","message":"Session store initialized","ts":"2026-05-10T06:36:20.417Z"}
+{"level":"INFO","module":"audit","message":"Audit store initialized","ts":"2026-05-10T06:36:20.418Z"}
+{"level":"INFO","module":"engine","message":"OpenCode engine initialized at http://127.0.0.1:54855","ts":"2026-05-10T06:36:23.084Z"}
+{"level":"INFO","module":"routes:workspace","message":"Loaded existing workspace: 7ec304ae at C:\\Users\\AHMED\\OneDrive\\Desktop\\OpenVICode","ts":"2026-05-10T06:36:23.085Z"}
+{"level":"INFO","module":"watcher","message":"Config watcher started","ts":"2026-05-10T06:36:23.086Z"}
+{"level":"INFO","module":"store","message":"Session store initialized","ts":"2026-05-10T06:36:48.160Z"}
+{"level":"INFO","module":"audit","message":"Audit store initialized","ts":"2026-05-10T06:36:48.162Z"}
+{"level":"INFO","module":"engine","message":"OpenCode engine initialized at http://127.0.0.1:62758","ts":"2026-05-10T06:36:50.903Z"}
+{"level":"INFO","module":"routes:workspace","message":"Loaded existing workspace: 7ec304ae at C:\\Users\\AHMED\\OneDrive\\Desktop\\OpenVICode","ts":"2026-05-10T06:36:50.904Z"}
+{"level":"INFO","module":"watcher","message":"Config watcher started","ts":"2026-05-10T06:36:50.905Z"}
+{"level":"INFO","module":"store","message":"Session store initialized","ts":"2026-05-10T06:38:16.261Z"}
+{"level":"INFO","module":"audit","message":"Audit store initialized","ts":"2026-05-10T06:38:16.262Z"}
+{"level":"INFO","module":"engine","message":"OpenCode engine initialized at http://127.0.0.1:4096","ts":"2026-05-10T06:38:19.018Z"}
+{"level":"INFO","module":"routes:workspace","message":"Loaded existing workspace: 7ec304ae at C:\\Users\\AHMED\\OneDrive\\Desktop\\OpenVICode","ts":"2026-05-10T06:38:19.019Z"}
+{"level":"INFO","module":"watcher","message":"Config watcher started","ts":"2026-05-10T06:38:19.020Z"}
+{"level":"INFO","module":"store","message":"Session store initialized","ts":"2026-05-10T06:38:41.305Z"}
+{"level":"INFO","module":"audit","message":"Audit store initialized","ts":"2026-05-10T06:38:41.307Z"}
+{"level":"INFO","module":"engine","message":"OpenCode engine initialized at http://127.0.0.1:61288","ts":"2026-05-10T06:38:44.035Z"}
+{"level":"INFO","module":"routes:workspace","message":"Loaded existing workspace: 7ec304ae at C:\\Users\\AHMED\\OneDrive\\Desktop\\OpenVICode","ts":"2026-05-10T06:38:44.036Z"}
+{"level":"INFO","module":"watcher","message":"Config watcher started","ts":"2026-05-10T06:38:44.037Z"}
+{"level":"INFO","module":"store","message":"Session store initialized","ts":"2026-05-10T06:39:23.728Z"}
+{"level":"INFO","module":"audit","message":"Audit store initialized","ts":"2026-05-10T06:39:23.730Z"}
+{"level":"INFO","module":"engine","message":"OpenCode engine initialized at http://127.0.0.1:4096","ts":"2026-05-10T06:39:26.337Z"}
+{"level":"INFO","module":"routes:workspace","message":"Loaded existing workspace: 7ec304ae at C:\\Users\\AHMED\\OneDrive\\Desktop\\OpenVICode","ts":"2026-05-10T06:39:26.338Z"}
+{"level":"INFO","module":"watcher","message":"Config watcher started","ts":"2026-05-10T06:39:26.340Z"}
+{"level":"INFO","module":"store","message":"Session store initialized","ts":"2026-05-10T06:40:18.016Z"}
+{"level":"INFO","module":"audit","message":"Audit store initialized","ts":"2026-05-10T06:40:18.018Z"}
+{"level":"INFO","module":"engine","message":"OpenCode engine initialized at http://127.0.0.1:59761","ts":"2026-05-10T06:40:20.767Z"}
+{"level":"INFO","module":"routes:workspace","message":"Loaded existing workspace: 7ec304ae at C:\\Users\\AHMED\\OneDrive\\Desktop\\OpenVICode","ts":"2026-05-10T06:40:20.768Z"}
+{"level":"INFO","module":"watcher","message":"Config watcher started","ts":"2026-05-10T06:40:20.769Z"}
+{"level":"INFO","module":"server","message":"Server started on http://localhost:4100","ts":"2026-05-10T06:40:20.772Z"}
+{"level":"INFO","module":"server","message":"Owner token (save this): 822658a68e0a6752f91a06c8010a8a6fa85a9e88e1509bf612058edb1a81c587","ts":"2026-05-10T06:40:20.772Z"}
+{"level":"INFO","module":"engine","message":"OpenCode session created: undefined for our session 917a8570-0fca-4776-a1c4-e33770a8b96e","ts":"2026-05-10T06:40:48.184Z"}
+{"level":"INFO","module":"routes:session","message":"Session created: 917a8570-0fca-4776-a1c4-e33770a8b96e in workspace 7ec304ae","ts":"2026-05-10T06:40:48.184Z"}
+{"level":"INFO","module":"routes:commands","message":"Command received in workspace 7ec304ae, session test","ts":"2026-05-10T06:41:24.126Z"}
+{"level":"INFO","module":"engine","message":"Prompt sent to OpenCode session undefined","ts":"2026-05-10T06:41:24.146Z"}
+{"level":"INFO","module":"routes:events","message":"SSE client connected to workspace 7ec304ae","ts":"2026-05-10T06:41:42.784Z"}
+{"level":"INFO","module":"routes:events","message":"SSE client disconnected from workspace 7ec304ae","ts":"2026-05-10T06:41:47.793Z"}
+{"level":"INFO","module":"store","message":"Session store initialized","ts":"2026-05-10T07:56:17.934Z"}
+{"level":"INFO","module":"audit","message":"Audit store initialized","ts":"2026-05-10T07:56:17.936Z"}
+{"level":"INFO","module":"engine","message":"OpenCode engine initialized at http://127.0.0.1:54058","ts":"2026-05-10T07:56:20.628Z"}
+{"level":"INFO","module":"routes:workspace","message":"Loaded existing workspace: 7ec304ae at C:\\Users\\AHMED\\OneDrive\\Desktop\\OpenVICode","ts":"2026-05-10T07:56:20.630Z"}
+{"level":"INFO","module":"watcher","message":"Config watcher started","ts":"2026-05-10T07:56:20.632Z"}
+{"level":"INFO","module":"server","message":"Server started on http://localhost:4100","ts":"2026-05-10T07:56:20.635Z"}
+{"level":"INFO","module":"server","message":"Owner token (save this): 822658a68e0a6752f91a06c8010a8a6fa85a9e88e1509bf612058edb1a81c587","ts":"2026-05-10T07:56:20.635Z"}
+{"level":"INFO","module":"routes:providers","message":"Providers updated for workspace 7ec304ae","ts":"2026-05-10T07:56:35.025Z"}
+{"level":"INFO","module":"watcher","message":"Config change detected: C:\\Users\\AHMED\\OneDrive\\Desktop\\OpenVICode\\.opencode\\openwork.json","ts":"2026-05-10T07:56:35.374Z"}

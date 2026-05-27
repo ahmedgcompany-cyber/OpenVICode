@@ -1,0 +1,5 @@
+{"level":"INFO","module":"store","message":"Session store initialized","ts":"2026-05-10T06:34:39.346Z"}
+{"level":"INFO","module":"audit","message":"Audit store initialized","ts":"2026-05-10T06:34:39.348Z"}
+{"level":"INFO","module":"engine","message":"OpenCode engine initialized at http://127.0.0.1:61963","ts":"2026-05-10T06:34:41.956Z"}
+{"level":"INFO","module":"routes:workspace","message":"Loaded existing workspace: 7ec304ae at C:\\Users\\AHMED\\OneDrive\\Desktop\\OpenVICode","ts":"2026-05-10T06:34:41.957Z"}
+{"level":"INFO","module":"watcher","message":"Config watcher started","ts":"2026-05-10T06:34:41.959Z"}

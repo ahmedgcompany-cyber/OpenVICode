@@ -1,0 +1,21 @@
+{
+  "name": "@openwork/cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "openwork": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "bun build --target=bun ./src/index.ts --outdir ./dist",
+    "dev": "bun run src/index.ts -- --workspace . --approval auto",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@openwork/server": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.3"
+  }
+}

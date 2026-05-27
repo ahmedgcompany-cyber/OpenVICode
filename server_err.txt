@@ -1,0 +1,14 @@
+Failed to start server: 4928 |       log18.info(`Hot reload complete`);
+4929 |       publishToAll({ type: "session_status", sessionId: "", status: "active" });
+4930 |       return jsonResponse(200, { status: "reloaded", sessionsResumed: activeIds.length });
+4931 |     }
+4932 |     return jsonResponse(200, { status: "no_reload_needed" });
+4933 |   const server2 = Bun.serve({
+                                  ^
+error: Failed to start server. Is port 4096 in use?
+ syscall: "listen",
+   errno: 0,
+    code: "EADDRINUSE"
+
+      at startServer (C:\Users\AHMED\OneDrive\Desktop\OpenVICode\packages\server\dist\index.js:4933:28)
+
